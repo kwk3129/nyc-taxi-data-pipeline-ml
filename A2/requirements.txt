@@ -1,0 +1,7 @@
+dask[dataframe]
+numpy
+matplotlib
+pyarrow
+s3fs
+pandas
+folium

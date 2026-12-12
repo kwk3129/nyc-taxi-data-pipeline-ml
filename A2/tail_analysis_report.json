@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "pca_model_pkl": "pca_model.pkl",
+    "xmin_quantile": 0.95
+  },
+  "tail_definition": {
+    "xmin": 0.4097554665588865,
+    "n_tail": 29,
+    "tail_fraction": 0.050347222222222224
+  },
+  "powerlaw_fit": {
+    "alpha": 7.918995740453346,
+    "r2": 0.9823835407833171
+  },
+  "classification": "heavy (power-law-like)"
+}

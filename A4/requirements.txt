@@ -1,0 +1,9 @@
+numpy
+pandas
+dask[dataframe]
+s3fs
+fsspec
+pyarrow
+scikit-learn
+xgboost
+matplotlib

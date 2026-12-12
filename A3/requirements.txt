@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+fsspec
+pyarrow
+pygam
+scipy
+s3fs
